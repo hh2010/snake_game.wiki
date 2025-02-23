@@ -20,7 +20,7 @@ Q-Learning is a type of reinforcement learning algorithm that maximizes this equ
 
 It takes essentially random actions until it gathers data on states, actions, and rewards, such that it follows the path toward maximum cumulative reward. I wanted to see how I can iterate on this simple algorithm, written from scratch, to improve the game score.
 
-## Assumptions
+## Initial Assumptions
 
 ```
 alpha=0.1,
@@ -30,6 +30,9 @@ epsilon_decay=0.995,
 epsilon_min=0.01,
 num_episodes=5000,
 ```
+
+food reward = +10
+die reward = -10
 
 Still thinking these through
 
