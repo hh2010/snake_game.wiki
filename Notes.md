@@ -27,3 +27,6 @@ In Summary:
 It makes sense to provide more detailed information if you want the agent to have the capacity for more nuanced decisions. However, in a tabular Q-learning setting, this may bloat the state space and slow convergence. For tabular methods, carefully chosen features that generalize well (such as the presence of danger or food in each direction) tend to work better. If you're ready to move beyond tabular Q-learning, richer state information combined with function approximation (e.g., deep learning) can leverage that extra detail effectively.
 
 This trade-off is why many implementations start with a simpler state (up/down/left/right signals) and then experiment with richer representations if the task complexity or desired performance requires it.
+
+### rewards
+* big impact of having "closer to food" "away from food" rather than just get food or collide
